@@ -1,0 +1,9 @@
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.csproj.AssemblyReference.cache
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.csproj.SuggestedBindingRedirects.cache
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.dll.config
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.AssemblyInfoInputs.cache
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.AssemblyInfo.cs
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.csproj.CoreCompileInputs.cache
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ENG AYMAN TAWFAQ\Desktop\InternshipManagement.API\InternshipManagement.API\obj\Debug\net5.0\InternshipManagement.API.MvcApplicationPartsAssemblyInfo.cache

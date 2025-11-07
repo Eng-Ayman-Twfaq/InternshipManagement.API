@@ -1,0 +1,7 @@
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.RazorAssemblyInfo.cache
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.RazorAssemblyInfo.cs
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.AssemblyInfoInputs.cache
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.AssemblyInfo.cs
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.csprojAssemblyReference.cache
+C:\Users\Ahmed_ALsharabi\source\repos\InternshipManagement.API\InternshipManagement.API\obj\Debug\netcoreapp2.1\InternshipManagement.API.dll.config
